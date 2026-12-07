@@ -124,7 +124,7 @@ Guide: **Dr. N Sangita Acharya**, School of Computer Science and Engineering, KI
 | Member | Role |
 |---|---|
 | Ashutosh Singh | Project start, design and dataset (labels, features, local-context features) |
-| Astitva Tripathi | Models and training (baselines, Random Forest, model comparison, Extra Trees, neural networks) |
+| Aarthak Rai | Models and training (baselines, Random Forest, model comparison, Extra Trees, neural networks) |
 | Divyanshu Puri | Validation and testing (regions, continents, locked final test) and GitHub deployment |
 | Keshav Sudarshan | Explainability (SHAP) and the presentation |
 | Aryan Singh | "I don't know" (confidence rules, conformal prediction), result checks, the project report and references |
